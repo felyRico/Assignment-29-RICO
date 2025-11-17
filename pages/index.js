@@ -19,7 +19,7 @@ export default function Home() {
         <p style={{ fontSize: '18px', color: '#666', marginBottom: '30px' }}>
           I'm sorry :('
                     </p>
-        <Link href="/students/advanced-crud" passHref>
+        <Link href="/students" passHref>
           <button style={{
             backgroundColor: '#1890ff',
             color: 'white',
